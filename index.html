@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#182d38"><title>音の切り出し</title>
+<link rel="stylesheet" href="style.css"><body><main><header><span class="mark" aria-hidden="true">♫</span> 音の切り出し</header>
+<section><div class="wave" aria-hidden="true"></div><h1>動画から音声へ</h1><p>MP4・MOVの音声を取り出して、再生・共有・保存できます。</p>
+<label class="pick"><input id="video" type="file" accept=".mp4,.mov,video/mp4,video/quicktime"><strong id="filename">動画を選ぶ</strong><small id="size">MP4 / MOV</small></label>
+<fieldset><legend>音声形式</legend><div class="formats"><label><input type="radio" name="format" value="m4a" checked><b>M4A</b><small>AACなら無劣化</small></label><label><input type="radio" name="format" value="mp3"><b>MP3</b><small>幅広い機器に対応</small></label></div></fieldset>
+<button id="go" disabled>音声を取り出す</button><p class="note">動画は端末内で処理します。</p><p id="msg" role="status"></p></section></main><script src="app.js"></script></body></html>
